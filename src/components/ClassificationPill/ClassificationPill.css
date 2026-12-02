@@ -1,0 +1,26 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 20px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.pill-recomendado {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.pill-revisar {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.pill-evitar {
+  background: var(--danger-bg);
+  color: var(--danger);
+}

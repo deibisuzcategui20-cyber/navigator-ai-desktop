@@ -1,0 +1,24 @@
+/* Utilidades compartidas entre componentes — evitan que cada uno redefina
+   lo mismo por su cuenta. */
+
+.tn {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--text-tertiary);
+}
+
+.chip-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.fineprint {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  line-height: 1.5;
+  margin: 0;
+}

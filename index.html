@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigator AI</title>
+    <script>
+      // Aplica el tema guardado antes de pintar, para no parpadear con el
+      // tema equivocado un instante antes de que React monte. Misma
+      // logica de default que src/stores/theme.ts.
+      (function () {
+        var t = localStorage.getItem("navigator-ai-theme");
+        if (t !== "system" && t !== "light" && t !== "dark") t = "dark";
+        if (t !== "system") document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

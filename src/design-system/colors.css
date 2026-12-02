@@ -1,0 +1,120 @@
+/* Paleta de Navigator AI — de docs/design/navigator-ai-desktop-v2.0.md (aprobado).
+   Oscuro es la base fija de :root (aplica siempre que no haya ninguna
+   preferencia explicita). @media (prefers-color-scheme: light) solo entra
+   en juego para el modo "Sistema" del selector de Ajustes -> Apariencia,
+   en sistemas con tema claro. [data-theme="dark"]/[data-theme="light"]
+   son la eleccion explicita del usuario y ganan siempre, en cualquier
+   direccion, por especificidad de CSS (ver hooks/useTheme.ts).
+
+   Bug real ya corregido una vez: antes de que existiera un selector real,
+   el @media de mas pisaba estos valores en cualquier sistema con tema
+   claro y la ventana se veia en blanco. Ahora que el selector existe
+   (Fase 7), el default real de la app es "dark" explicito -- ver
+   stores/theme.ts y el script anti-flash en index.html -- asi que ese
+   bug no puede repetirse aunque el bloque de @media vuelva a existir. */
+
+:root {
+  --canvas: #0a0e10;
+  --surface: #10161a;
+  --surface-raised: #161e22;
+  --border: #223038;
+  --border-soft: #1a2327;
+
+  --text-primary: #e9f1f0;
+  --text-secondary: #8fa3a3;
+  --text-tertiary: #566669;
+
+  --accent: #22c3b6;
+  --accent-strong: #4fdbce;
+  --accent-contrast: #04211e;
+
+  --success: #3fb27f;
+  --success-bg: rgba(63, 178, 127, 0.15);
+  --warning: #d9a441;
+  --warning-bg: rgba(217, 164, 65, 0.15);
+  --danger: #e5654f;
+  --danger-bg: rgba(229, 101, 79, 0.15);
+  --gold: #d9b25e;
+  --gold-bg: rgba(217, 178, 94, 0.14);
+  --gold-contrast: #241905;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --canvas: #f6f9f9;
+    --surface: #ffffff;
+    --surface-raised: #ffffff;
+    --border: #dce4e3;
+    --border-soft: #e7edec;
+
+    --text-primary: #0e1517;
+    --text-secondary: #4c5c5c;
+    --text-tertiary: #8a9797;
+
+    --accent: #0e8e82;
+    --accent-strong: #0b756b;
+    --accent-contrast: #ffffff;
+
+    --success: #1e8a5a;
+    --success-bg: rgba(30, 138, 90, 0.1);
+    --warning: #a9781f;
+    --warning-bg: rgba(169, 120, 31, 0.12);
+    --danger: #c6432e;
+    --danger-bg: rgba(198, 67, 46, 0.1);
+    --gold: #9c7a26;
+    --gold-bg: rgba(156, 122, 38, 0.12);
+    --gold-contrast: #ffffff;
+  }
+}
+
+:root[data-theme="dark"] {
+  --canvas: #0a0e10;
+  --surface: #10161a;
+  --surface-raised: #161e22;
+  --border: #223038;
+  --border-soft: #1a2327;
+
+  --text-primary: #e9f1f0;
+  --text-secondary: #8fa3a3;
+  --text-tertiary: #566669;
+
+  --accent: #22c3b6;
+  --accent-strong: #4fdbce;
+  --accent-contrast: #04211e;
+
+  --success: #3fb27f;
+  --success-bg: rgba(63, 178, 127, 0.15);
+  --warning: #d9a441;
+  --warning-bg: rgba(217, 164, 65, 0.15);
+  --danger: #e5654f;
+  --danger-bg: rgba(229, 101, 79, 0.15);
+  --gold: #d9b25e;
+  --gold-bg: rgba(217, 178, 94, 0.14);
+  --gold-contrast: #241905;
+}
+
+:root[data-theme="light"] {
+  --canvas: #f6f9f9;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --border: #dce4e3;
+  --border-soft: #e7edec;
+
+  --text-primary: #0e1517;
+  --text-secondary: #4c5c5c;
+  --text-tertiary: #8a9797;
+
+  --accent: #0e8e82;
+  --accent-strong: #0b756b;
+  --accent-contrast: #ffffff;
+
+  --success: #1e8a5a;
+  --success-bg: rgba(30, 138, 90, 0.1);
+  --warning: #a9781f;
+  --warning-bg: rgba(169, 120, 31, 0.12);
+  --danger: #c6432e;
+  --danger-bg: rgba(198, 67, 46, 0.1);
+  --gold: #9c7a26;
+  --gold-bg: rgba(156, 122, 38, 0.12);
+  --gold-contrast: #ffffff;
+}

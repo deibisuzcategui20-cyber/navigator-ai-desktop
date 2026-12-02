@@ -1,0 +1,40 @@
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  color: var(--text-primary);
+  background: var(--surface-raised);
+}
+
+.nav-item-active {
+  background: var(--surface-raised);
+  color: var(--text-primary);
+}
+
+.nav-item-active .nav-item-icon {
+  color: var(--accent);
+}
+
+.nav-item-icon {
+  display: flex;
+  flex: none;
+  color: currentColor;
+}
+
+.nav-item:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

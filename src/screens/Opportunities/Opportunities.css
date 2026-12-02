@@ -1,0 +1,87 @@
+.opportunities-screen {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.opportunities-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.opportunities-eyebrow {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin: 0 0 6px;
+}
+
+.opportunities-title {
+  font-family: var(--font-sans);
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.opportunities-body {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.opportunities-main-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.opportunities-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.opp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  overflow-y: auto;
+}
+
+.opportunities-empty-state {
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  color: var(--text-tertiary);
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  padding: 40px;
+}
+
+.opportunities-empty-state svg {
+  color: var(--text-tertiary);
+}
+
+.opportunities-empty-state p {
+  font-size: 13px;
+  max-width: 34ch;
+  line-height: 1.5;
+  margin: 0;
+}

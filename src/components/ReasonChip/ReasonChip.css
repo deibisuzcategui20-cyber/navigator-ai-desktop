@@ -1,0 +1,31 @@
+.reason-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-soft);
+  color: var(--text-secondary);
+}
+
+.rc-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.rc-good .rc-dot {
+  background: var(--success);
+}
+.rc-warn .rc-dot {
+  background: var(--warning);
+}
+.rc-bad .rc-dot {
+  background: var(--danger);
+}
+.rc-neutral .rc-dot {
+  background: var(--text-tertiary);
+}

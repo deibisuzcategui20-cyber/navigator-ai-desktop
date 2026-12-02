@@ -71,4 +71,3 @@ The documented Uvicorn command binds the API to `127.0.0.1`. The research engine
 ## License
 
 No license has been selected for this project yet. Until a license is added, the source is visible but no permission to reuse or redistribute it is granted.
-
